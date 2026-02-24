@@ -117,14 +117,14 @@
   <div class="container py-4 d-flex justify-content-md-between flex-column flex-md-row text-white">
     <ul class="theme-footer-address d-flex flex-column flex-xl-row" itemscope itemtype="http://schema.org/LocalBusiness">
       <li>
-        <strong itemprop="name">2shine DNN BS5 2sxc </strong>
+        <strong itemprop="name">2sxc 2shine</strong>
       </li>
       <li>
         <span itemprop="address" itemscope itemtype="http://schema.org/PostalAddress">
-          <span itemprop="streetAddress">Shine Road 77</span>,
-          <span itemprop="postalCode">50355</span>
-          <span itemprop="addressLocality">Shine City</span>,
-          <span itemprop="addressCountry">Shine Country</span>
+          <span itemprop="streetAddress">Langäulistrasse 62</span>,
+          <span itemprop="postalCode">9470 </span>
+          <span itemprop="addressLocality">Buchs SG</span>,
+          <span itemprop="addressCountry">Switzerland</span>
         </span>
       </li>
         <li><a href="tel:+41817506777">+41 81 750 67 77</a></li>
